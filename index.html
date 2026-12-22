@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HEIST | James Thomas and Jesse Wellens</title>
+<meta name="description" content="Films, reels and AI video for artists and brands, made by James Thomas and Jesse Wellens.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a0a0a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="HEIST | James Thomas and Jesse Wellens">
+<meta property="og:description" content="Films, reels and AI video for artists and brands.">
+<meta property="og:image" content="https://jamesthomasphoto-rgb.github.io/heist/og-heist-v2-1.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://jamesthomasphoto-rgb.github.io/heist/">
+<link rel="canonical" href="https://jamesthomasphoto-rgb.github.io/heist/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ece9e2' d='M0 0h16v32H0z'/%3E%3Cpath fill='%230a0a0a' d='M16 0h16v32H16z'/%3E%3Cpath fill='%230a0a0a' d='M7 7h5v7h4v4h-4v7H7z'/%3E%3Cpath fill='%23ece9e2' d='M25 7h-5v7h-4v4h4v7h5z'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/Archivo-VF.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Archivo;src:url(fonts/Archivo-VF.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@property --s{syntax:"<percentage>";inherits:true;initial-value:50%}
+:root{--ink:#0a0a0a;--bone:#ece9e2;--dim:#a5a29b;--hot:#ffe500;--pad:clamp(18px,3.4vw,52px);--gap:clamp(76px,11vw,168px);--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:60px}
+body{background:var(--ink);color:var(--bone);font:400 17px/1.5 Archivo,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}ul,ol{list-style:none}i{font-style:normal}
+::selection{background:var(--hot);color:var(--ink)}
+:focus-visible{outline:2px solid var(--hot);outline-offset:3px}
+h2,.big-type{font-weight:850;font-stretch:66%;text-transform:uppercase;line-height:.88;letter-spacing:-.012em;font-size:clamp(58px,10.4vw,168px);text-wrap:balance}
+.lead{font-size:clamp(18px,1.6vw,23px);line-height:1.42;max-width:34em;text-wrap:pretty}
+.fine{font-size:13px;line-height:1.5;color:var(--dim);max-width:62ch}
+.sec{padding:var(--gap) var(--pad)}
+.bone{background:var(--bone);color:var(--ink)}.bone .fine{color:#5d5a54}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;font-weight:650;font-size:16px;white-space:nowrap;border:0;cursor:pointer;font-family:inherit;transition:background .2s,color .2s}
+.btn.a{background:var(--hot);color:var(--ink)}.btn.a:hover{background:var(--bone)}
+.btn.b{box-shadow:inset 0 0 0 1.5px currentColor}.btn.b:hover{background:var(--bone);color:var(--ink)}
+
+/* nav */
+.nav{position:fixed;inset:0 0 auto;z-index:40;display:flex;align-items:center;justify-content:space-between;height:60px;padding:0 var(--pad);background:var(--ink);transform:translateY(-101%);transition:transform .45s var(--ease)}
+.nav.on{transform:none}
+.nav .w{font-weight:900;font-stretch:125%;font-size:21px;letter-spacing:-.01em}
+.nav div{display:flex;align-items:center;gap:28px;font-size:15px}
+.nav div a:not(.btn):hover{color:var(--hot)}
+.nav .btn{min-height:40px;padding:0 18px;font-size:15px}
+.ver{position:absolute;top:9px;left:var(--pad);z-index:6;font-size:10px;line-height:1;pointer-events:none;color:#77746e}
+
+/* hero */
+.hero{height:100svh;min-height:560px;max-height:1200px;display:grid;grid-template-rows:1fr auto;position:relative}
+.split{position:relative;overflow:hidden;--s:50%;animation:drift 14s ease-in-out 2.4s infinite;background:var(--ink)}
+@keyframes drift{0%,100%{--s:50%}25%{--s:46%}75%{--s:54%}}
+.side{position:absolute;inset:0;overflow:hidden}
+.side.l{background:#d9d7d2;color:var(--ink);clip-path:inset(0 calc(100% - var(--s)) 0 0)}
+.side.r{background:#060606;color:var(--bone);clip-path:inset(0 0 0 var(--s))}
+.side .ph{position:absolute;top:0;bottom:0;width:66%;overflow:hidden}
+.side.l .ph{left:-8%;animation:inL 1.5s var(--ease) both}.side.r .ph{right:-8%;animation:inR 1.5s var(--ease) both}
+.side.l .ph img{object-position:50% 12%}.side.r .ph img{object-position:46% 0}
+.side.l .ph::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(217,215,210,.72))}
+.side.r .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#060606 0,transparent 14%,transparent 80%,#060606),linear-gradient(transparent 50%,rgba(6,6,6,.7))}
+@keyframes inL{from{transform:translateX(9%) scale(1.06)}}@keyframes inR{from{transform:translateX(-9%) scale(1.06)}}
+.word{position:absolute;left:0;right:0;bottom:0;overflow:hidden;text-align:center;font-weight:900;font-stretch:125%;font-size:min(25.6vw,49svh);line-height:.735;letter-spacing:-.035em;padding-bottom:.028em;white-space:nowrap}
+.word span{display:block;margin-left:-2.2vw;animation:rise 1.2s var(--ease) .25s both}
+@keyframes rise{from{transform:translateY(105%)}}
+.who{position:absolute;top:clamp(26px,3vw,40px);font-weight:650;font-size:clamp(15px,1.5vw,21px);line-height:1.15}
+.side.l .who{left:var(--pad)}.side.r .who{right:var(--pad);text-align:right}
+.seam{position:absolute;top:0;bottom:0;left:var(--s);width:8px;margin-left:-4px;background:var(--hot);box-shadow:0 0 34px 3px rgba(255,229,0,.55);transform-origin:top;animation:cut .8s cubic-bezier(.7,0,.2,1) both}
+@keyframes cut{from{transform:scaleY(0)}}
+.strip{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:22px var(--pad)}
+.strip p{font-size:clamp(17px,1.6vw,23px);line-height:1.3;max-width:27em;text-wrap:balance}
+.strip div{display:flex;gap:12px;flex:none}
+
+/* caution tape */
+.tapes{position:relative;height:clamp(150px,17vw,270px);background:linear-gradient(var(--bone) 50%,var(--ink) 50%);overflow:hidden}
+.tape{position:absolute;left:-6%;width:130%;top:50%;height:clamp(44px,4.9vw,78px);margin-top:calc(clamp(44px,4.9vw,78px)/-2);background:var(--hot);color:var(--ink);display:flex;align-items:center;white-space:nowrap;font-weight:850;font-stretch:80%;font-size:clamp(20px,2.4vw,38px);line-height:1;text-transform:uppercase}
+.tape i{flex:none;align-self:stretch;width:clamp(70px,8vw,130px);margin:0 clamp(16px,1.8vw,30px);background:repeating-linear-gradient(-55deg,var(--ink) 0 14px,transparent 14px 28px)}
+.tape.x{transform:rotate(4.2deg)}.tape.y{transform:rotate(-2.6deg);box-shadow:0 10px 34px rgba(0,0,0,.35)}
+@supports(animation-timeline:view()){.tape{animation:pull linear both;animation-timeline:view()}.tape.x{animation-name:pullx}}
+@keyframes pull{from{translate:0}to{translate:-14%}}@keyframes pullx{from{translate:-14%}to{translate:0}}
+
+/* numbers */
+.num{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(28px,4vw,56px)}
+.num .n{font-weight:900;font-stretch:100%;font-size:14.9vw;line-height:.78;letter-spacing:-.045em;font-variant-numeric:tabular-nums;margin-left:-.04em}
+.num .row{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(28px,5vw,80px);align-items:start}
+.num dl{display:grid;gap:0}.num dl div{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:13px 0;border-top:1.5px solid var(--ink)}
+.num dt{font-size:16px}.num dd{font-weight:800;font-stretch:80%;font-size:clamp(28px,2.7vw,40px);line-height:1;order:2}
+
+/* directing */
+.dir{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:0 clamp(28px,5vw,84px);padding:0 var(--pad) 0 0;align-items:stretch}
+.dir .pic{min-height:100%;position:relative}.dir .pic img{position:absolute;inset:0;object-position:50% 20%}
+.dir .txt{padding:var(--gap) 0}
+.dir h2{font-size:clamp(58px,8.6vw,140px);margin-bottom:clamp(28px,3.4vw,52px)}
+.credits li{display:grid;grid-template-columns:1fr auto;gap:2px 20px;padding:15px 0;border-top:1px solid #333}
+.credits b{font-weight:750;font-stretch:78%;font-size:clamp(25px,2.7vw,40px);line-height:1.02}
+.credits span{grid-row:2;color:var(--dim);font-size:15px}.credits i{color:var(--dim);font-size:15px;padding-top:.5em}
+.films{margin-top:clamp(44px,5vw,76px)}.films .lead{margin-bottom:22px}
+.films ul{columns:2;column-gap:36px}.films li{break-inside:avoid;display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-top:1px solid #333;font-size:15px}
+.films li b{font-weight:600}.films li i{color:var(--dim);white-space:nowrap}
+.films a{text-decoration:underline;text-decoration-color:var(--hot);text-underline-offset:3px}
+
+/* reels */
+.reels{padding:var(--gap) 0 0}.reels .hd{padding:0 var(--pad);display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:clamp(26px,3vw,46px)}
+.rail{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x proximity;padding:0 var(--pad) 26px;scroll-padding:var(--pad);scrollbar-width:thin;scrollbar-color:var(--hot) #1c1c1c}
+.reel{flex:0 0 clamp(224px,25vw,372px);aspect-ratio:4/5;position:relative;overflow:hidden;scroll-snap-align:start}
+.reel img{transition:transform .9s var(--ease)}.reel:hover img{transform:scale(1.05)}
+.reel span{position:absolute;inset:auto 0 0;padding:70px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.86));display:grid;gap:3px}
+.reel b{font-weight:750;font-stretch:80%;font-size:clamp(20px,1.7vw,25px);line-height:1.05}.reel i{font-size:15px;color:#d8d5ce}
+
+/* artists */
+.arts .hd{display:grid;grid-template-columns:1.5fr 1fr;gap:24px clamp(28px,5vw,80px);align-items:end;margin-bottom:clamp(28px,3.6vw,56px)}
+.wall{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:0 calc(var(--pad)*-1);padding:0 6px}
+.art{position:relative;overflow:hidden;aspect-ratio:4/5;background:#141414}.art.big{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.art img{transition:transform 1.1s var(--ease);position:absolute;inset:0}
+.art figcaption{position:absolute;inset:auto 0 0;padding:90px clamp(12px,1.4vw,22px) clamp(10px,1.2vw,18px);background:linear-gradient(transparent,rgba(5,5,5,.88))}
+.art b{display:block;font-weight:850;font-stretch:64%;text-transform:uppercase;font-size:clamp(30px,4.5vw,74px);line-height:.86;letter-spacing:-.01em}
+.art.big b{font-size:clamp(66px,11vw,180px)}.art i{display:block;margin-top:8px;font-size:15px;color:#d8d5ce}.art.big i{font-size:clamp(16px,1.5vw,21px)}
+.art::after{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--hot);box-shadow:0 0 14px 2px rgba(255,229,0,.8);opacity:0}
+.art.txt{background:var(--hot);color:var(--ink)}.art.txt figcaption{background:none;inset:0;display:flex;flex-direction:column;justify-content:flex-end}.art.txt i{color:var(--ink)}.art.txt::after{display:none}
+@media(hover:hover){.art:hover img{transform:scale(1.05)}.art:hover::after{opacity:1;animation:sweep 1s cubic-bezier(.5,0,.3,1) both}}
+@keyframes sweep{to{top:100%}}
+.after{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-top:26px}
+
+/* make */
+.make h2{margin-bottom:clamp(28px,4vw,60px)}
+.make ul{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(28px,5vw,80px)}
+.make li{border-top:1.5px solid var(--ink);padding:18px 0 clamp(22px,2.6vw,38px)}
+.make b{display:block;font-weight:800;font-stretch:76%;font-size:clamp(29px,3.3vw,50px);line-height:1;margin-bottom:8px;text-wrap:balance}
+.make .run{margin-top:clamp(40px,6vw,92px);display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:n;background:var(--ink);color:var(--bone)}
+.run li{border:0;padding:24px clamp(16px,1.8vw,28px) 30px;counter-increment:n;border-left:1px solid #333}.run li:first-child{border-left:0}
+.run li::before{content:counter(n);display:block;color:var(--hot);font-weight:900;font-size:21px;margin-bottom:34px}
+.make .run b{font-size:clamp(25px,2.2vw,34px)}.run span{color:#c4c1ba;font-size:16px}
+
+/* founders */
+.two{display:grid;grid-template-columns:1fr 1fr}
+.two article{position:relative;display:flex;flex-direction:column}.two .pic{aspect-ratio:5/6;overflow:hidden}
+.two .t{padding:26px var(--pad) clamp(44px,5vw,76px);flex:1}
+.two h3{font-weight:850;font-stretch:66%;text-transform:uppercase;font-size:clamp(46px,7.2vw,118px);line-height:.88;letter-spacing:-.01em;margin-bottom:14px}
+.two .role{font-weight:650;margin-bottom:8px}
+.two .j{background:var(--bone);color:var(--ink)}
+
+/* contact */
+.go{background:var(--hot);color:var(--ink);display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(32px,6vw,96px);align-items:start}
+.go .lead{margin-top:22px;max-width:24em}
+form{display:grid;gap:18px}label{display:grid;gap:4px;font-weight:650;font-size:15px}
+input,textarea{width:100%;font:500 18px/1.4 Archivo,Arial,sans-serif;color:var(--ink);background:transparent;border:0;border-bottom:2px solid var(--ink);padding:9px 0;border-radius:0}
+textarea{min-height:92px;resize:vertical}input:focus,textarea:focus{outline:0;border-bottom-width:4px;padding-bottom:7px}
+fieldset{border:0;display:flex;gap:10px;flex-wrap:wrap}fieldset label{display:block;cursor:pointer}fieldset input{position:absolute;opacity:0;width:1px;height:1px}
+fieldset span{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;box-shadow:inset 0 0 0 2px var(--ink)}fieldset input:checked+span{background:var(--ink);color:var(--bone)}fieldset input:focus-visible+span{outline:2px solid var(--ink);outline-offset:3px}
+.go .btn{background:var(--ink);color:var(--bone);justify-self:start}.go .btn:hover{background:var(--bone);color:var(--ink)}
+.go .fine{color:var(--ink)}
+
+/* billing block */
+footer{padding:clamp(56px,7vw,110px) var(--pad) 34px;text-align:center}
+.bill{font-stretch:62%;text-transform:uppercase;font-size:clamp(19px,2.5vw,38px);line-height:1.08;color:#c9c6bf;max-width:36em;margin:0 auto clamp(36px,5vw,70px);text-wrap:balance}
+.bill small{font-size:.52em;vertical-align:.32em;margin:0 .12em 0 .42em;color:var(--dim)}.bill b{white-space:nowrap;font-weight:700;color:var(--bone)}
+footer .fine{margin:0 auto;font-size:12px;max-width:96ch}footer .fine+.fine{margin-top:12px}
+
+@media(max-width:820px){
+ .nav div a:not(.btn){display:none}
+ .word span{margin-left:-1vw}.word{font-stretch:62%;font-size:46.5vw;letter-spacing:-.02em;line-height:.74}
+ .side.r .ph img{object-position:44% 0}.side.l .ph img{object-position:52% 0}
+ .strip{flex-direction:column;align-items:stretch;gap:16px;padding:18px var(--pad) 22px}.strip .btn{flex:1}
+ .num .row,.arts .hd,.go,.make ul{grid-template-columns:minmax(0,1fr)}
+ .num .n{font-size:14.4vw}
+ .dir{grid-template-columns:1fr;padding:0}.dir .pic{aspect-ratio:4/5;min-height:0}.dir .txt{padding:40px var(--pad) var(--gap)}
+ .films ul{columns:1}.reel{flex-basis:70vw}
+ .wall{grid-template-columns:1fr 1fr;gap:4px;padding:0 4px}.art.big{aspect-ratio:4/5}.art b{font-size:11.4vw}.art.big b{font-size:25vw}.art.txt b{font-size:10vw}
+ .make .run{grid-template-columns:1fr}.run li{border-left:0;border-top:1px solid #333;display:grid;grid-template-columns:34px 1fr;padding:18px}.run li:first-child{border-top:0}.run li::before{margin:0;grid-row:1/3}
+ .after{flex-direction:column;align-items:flex-start}
+ .two{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.tape{translate:0}}
+</style>
+</head>
+<body>
+<nav class="nav" id="nav" aria-label="Main"><a class="w" href="#top">HEIST</a><div><a href="#work">Work</a><a href="#artists">Artists</a><a href="#make">What we make</a><a href="#us">James and Jesse</a><a class="btn a" href="#start">Start a job</a></div></nav>
+
+<header class="hero" id="top">
+  <div class="split" id="split">
+    <div class="side l"><div class="ph"><img src="images/james.jpg" alt="James Thomas" width="1320" height="1596" fetchpriority="high"></div><p class="who">James<br>Thomas</p><div class="word" aria-hidden="true"><span>HEIST</span></div></div>
+    <div class="side r"><div class="ph"><img src="images/jesse.jpg" alt="Jesse Wellens" width="1560" height="1519" fetchpriority="high"></div><p class="who">Jesse<br>Wellens</p><h1 class="word"><span>HEIST</span></h1></div>
+    <div class="seam" aria-hidden="true"></div>
+    <div class="ver" aria-hidden="true">v2.1 · Dec 22, 2026</div>
+  </div>
+  <div class="strip"><p>Films, reels and AI video for artists and brands that want to be talked about.</p><div><a class="btn a" href="#start">Start a job</a><a class="btn b" href="#work">See the work</a></div></div>
+</header>
+
+<main>
+<section class="sec bone num" aria-label="The numbers">
+  <p class="n">466,664,903</p>
+  <div class="row">
+    <div><p class="lead">Views on @deathrow_ai, home of the AI films starring Snoop Dogg. Jesse is a director at Death Row AI.</p><p class="fine" style="margin-top:14px">Death Row AI count from deathrowai.com, October 9, 2026. Jesse’s counts read on Instagram and YouTube, December 19, 2026.</p></div>
+    <dl><div><dt>Subscribers, Jesse on YouTube</dt><dd>10.4M</dd></div><div><dt>Followers, @jessewelle on Instagram</dt><dd>1.47M</dd></div><div><dt>Views across 12 of Jesse’s reels</dt><dd>29.5M</dd></div></dl>
+  </div>
+</section>
+
+<div class="tapes" aria-hidden="true"><div class="tape x"><span>HEIST</span><i></i><span>James Thomas</span><i></i><span>Jesse Wellens</span><i></i><span>HEIST</span><i></i><span>James Thomas</span><i></i><span>Jesse Wellens</span><i></i><span>HEIST</span><i></i><span>James Thomas</span><i></i><span>Jesse Wellens</span><i></i><span>HEIST</span><i></i><span>James Thomas</span><i></i><span>Jesse Wellens</span><i></i></div><div class="tape y"><span>HEIST</span><i></i><span>James Thomas</span><i></i><span>Jesse Wellens</span><i></i><span>HEIST</span><i></i><span>James Thomas</span><i></i><span>Jesse Wellens</span><i></i><span>HEIST</span><i></i><span>James Thomas</span><i></i><span>Jesse Wellens</span><i></i><span>HEIST</span><i></i><span>James Thomas</span><i></i><span>Jesse Wellens</span><i></i></div></div>
+
+<section class="dir" id="work">
+  <div class="pic"><img src="images/jesse-snoop.jpg" alt="Snoop Dogg and Jesse Wellens on set" loading="lazy" width="1120" height="1400"></div>
+  <div class="txt">
+    <h2>Jesse directs Snoop</h2>
+    <ul class="credits"><li><b>Slid Off</b><span>Snoop Dogg</span><i>2026</i></li><li><b>Stop Counting My Poccets</b><span>Snoop Dogg</span><i>2026</i></li><li><b>Sophisticated Crippin’</b><span>Snoop Dogg</span><i>2025</i></li><li><b>Crip Ya Enthusiasm</b><span>Snoop Dogg, with James DeFina</span><i>2022</i></li><li><b>Lavender</b><span>BADBADNOTGOOD, Kaytranada and Snoop Dogg, with James DeFina</span><i>2017</i></li></ul>
+    <div class="films"><p class="lead">More from Death Row AI, where Jesse is a director. Every one stars Snoop, and the <a href="https://deathrowai.com" target="_blank" rel="noopener">Fitting Room</a> lets fans change his look and shop it.</p><ul><li><b>Spider Snoop</b><i>25.3M views</i></li><li><b>Snoop on His MJ</b><i>5.5M views</i></li><li><b>Iron Cuz</b><i>5.5M views</i></li><li><b>Dogg of the Rings</b><i>2.2M views</i></li><li><b>10 Til Midnight</b><i>1.9M views</i></li><li><b>Venice Skatepark</b><i>New</i></li><li><b>Paisley Dirt Bike</b><i>New</i></li><li><b>Long Beachin’</b><i>Music video, 2026</i></li></ul></div>
+  </div>
+</section>
+
+<section class="reels" id="reels">
+  <div class="hd"><h2>Reels people send around</h2></div>
+  <div class="rail" tabindex="0" aria-label="Jesse Wellens reels on Instagram"><a class="reel" href="https://www.instagram.com/reel/CjbXvcSjFR6/" target="_blank" rel="noopener"><img src="images/reel-CjbXvcSjFR6.jpg" alt="" loading="lazy" width="640" height="800"><span><b>Crip Ya Enthusiasm: Larry Dogg</b><i>12.1M views</i></span></a><a class="reel" href="https://www.instagram.com/reel/DgGf5iNxw7X/" target="_blank" rel="noopener"><img src="images/reel-DgGf5iNxw7X.jpg" alt="" loading="lazy" width="640" height="800"><span><b>I Found Myself in GTA 6</b><i>7.6M views</i></span></a><a class="reel" href="https://www.instagram.com/reel/CD4uLqoJJLF/" target="_blank" rel="noopener"><img src="images/reel-CD4uLqoJJLF.jpg" alt="" loading="lazy" width="640" height="800"><span><b>Silver Surfer Thru NYC</b><i>7.0M views</i></span></a><a class="reel" href="https://www.instagram.com/reel/Dejp5G5ysdQ/" target="_blank" rel="noopener"><img src="images/reel-Dejp5G5ysdQ.jpg" alt="" loading="lazy" width="640" height="800"><span><b>Philly the Game: LeBron DLC</b><i>1.9M views</i></span></a><a class="reel" href="https://www.instagram.com/reel/Dd-HBoWTnjD/" target="_blank" rel="noopener"><img src="images/reel-Dd-HBoWTnjD.jpg" alt="" loading="lazy" width="640" height="800"><span><b>GTA: Philly</b><i>197K likes</i></span></a><a class="reel" href="https://www.instagram.com/reel/De-AIZByKsm/" target="_blank" rel="noopener"><img src="images/reel-De-AIZByKsm.jpg" alt="" loading="lazy" width="640" height="800"><span><b>New House in Venice</b><i>358K views</i></span></a><a class="reel" href="https://www.instagram.com/reel/Dfl4D9-S44-/" target="_blank" rel="noopener"><img src="images/reel-Dfl4D9-S44-.jpg" alt="" loading="lazy" width="640" height="800"><span><b>Vice City in Real Life, Miami</b><i>242K views</i></span></a><a class="reel" href="https://www.instagram.com/reel/DfPssWKxzko/" target="_blank" rel="noopener"><img src="images/reel-DfPssWKxzko.jpg" alt="" loading="lazy" width="640" height="800"><span><b>Miami Beach Action Scene</b><i>230K views</i></span></a><a class="reel" href="https://www.instagram.com/reel/DRAfw2lErGs/" target="_blank" rel="noopener"><img src="images/reel-DRAfw2lErGs.jpg" alt="" loading="lazy" width="640" height="800"><span><b>Japan Construction-Worker Lookbook</b><i>32K likes</i></span></a></div>
+</section>
+
+<section class="sec arts" id="artists">
+  <div class="hd"><h2>The artists around us</h2><p class="lead">Jesse directs for Snoop. The rest are artists in the network James and Jesse have built, from hip-hop to house.</p></div>
+  <div class="wall"><figure class="art big"><img src="images/artist-snoop.jpg" alt="Snoop Dogg" loading="lazy" width="480" height="600" style="object-position:50% 20%" ><figcaption><b>Snoop Dogg</b><i>Directed by Jesse</i></figcaption></figure><figure class="art"><img src="images/artist-em.jpg" alt="Eminem" loading="lazy" width="480" height="600"><figcaption><b>Eminem</b></figcaption></figure><figure class="art"><img src="images/artist-post.jpg" alt="Post Malone" loading="lazy" width="480" height="600"><figcaption><b>Post Malone</b></figcaption></figure><figure class="art"><img src="images/artist-future.jpg" alt="Future" loading="lazy" width="480" height="600"><figcaption><b>Future</b></figcaption></figure><figure class="art"><img src="images/artist-chris.jpg" alt="Chris Brown" loading="lazy" width="480" height="600"><figcaption><b>Chris Brown</b></figcaption></figure><figure class="art"><img src="images/artist-tyga.jpg" alt="Tyga" loading="lazy" width="480" height="600"><figcaption><b>Tyga</b></figcaption></figure><figure class="art"><img src="images/artist-mgk.jpg" alt="MGK" loading="lazy" width="480" height="600"><figcaption><b>MGK</b></figcaption></figure><figure class="art"><img src="images/artist-don.jpg" alt="Don Toliver" loading="lazy" width="480" height="600"><figcaption><b>Don Toliver</b></figcaption></figure><figure class="art"><img src="images/artist-summit.jpg" alt="John Summit" loading="lazy" width="480" height="600"><figcaption><b>John Summit</b></figcaption></figure><figure class="art"><img src="images/artist-sheck.jpg" alt="Sheck Wes" loading="lazy" width="480" height="600"><figcaption><b>Sheck Wes</b></figcaption></figure><figure class="art"><img src="images/artist-nora.jpg" alt="Nora En Pure" loading="lazy" width="480" height="600"><figcaption><b>Nora En Pure</b></figcaption></figure><figure class="art txt"><figcaption><b>TroyBoi</b></figcaption></figure><figure class="art txt"><figcaption><b>XXX&shy;TENTACION</b><i>Estate and team</i></figcaption></figure></div>
+  <div class="after"><p class="fine">Our network, not a client list. No artist shown here is endorsing HEIST.</p><a class="btn b" href="#start">Coming up? Talk to us</a></div>
+</section>
+
+<section class="sec bone make" id="make">
+  <h2>What we make</h2>
+  <ul><li><b>AI films and music videos</b><span>Short films and full-length videos built with AI, directed like any other film.</span></li><li><b>Reels people pass on</b><span>Repeatable formats for Reels, TikTok and Shorts, on a steady rhythm.</span></li><li><b>Creative direction</b><span>One clear point of view for the era, the release or the campaign.</span></li><li><b>Look and world</b><span>The palette, styling and visual language fans spot in half a second.</span></li><li><b>Release rollouts</b><span>Teasers, the announcement, release day and the weeks after.</span></li><li><b>Live, tour and behind the scenes</b><span>The show, the rehearsal, the studio and the road.</span></li><li><b>Interactive 3D and merch</b><span>Worlds fans can click around in, and shop from.</span></li><li><b>Ad-ready cuts</b><span>Hooks and cutdowns, ready for your media team.</span></li></ul>
+  <ol class="run"><li><b>Plan the job</b><span>The story, the look and the dates it has to land on.</span></li><li><b>Make it</b><span>We direct it, shoot it and produce it.</span></li><li><b>Let it out</b><span>It rolls out across your own channels.</span></li><li><b>Go again</b><span>What people react to decides what we make next.</span></li></ol>
+</section>
+
+<section class="two" id="us" aria-label="James and Jesse">
+  <article class="j"><div class="pic"><img src="images/james-full.jpg" alt="James Thomas, seated" loading="lazy" width="1150" height="1380"></div><div class="t"><h3>James Thomas</h3><p class="role">Founder. Strategy and production.</p><p class="lead">Runs THOMAS Productions, with shoots across the country. He builds the plan, brings the crew and gets it made.</p></div></article>
+  <article><div class="pic"><img src="images/jesse-full.jpg" alt="Jesse Wellens in Japan" loading="lazy" width="900" height="1125" style="object-position:50% 0"></div><div class="t"><h3>Jesse Wellens</h3><p class="role">Co-founder. Creative direction.</p><p class="lead">Directs music videos, AI films and the reels above. Ten million people subscribe to him on YouTube.</p></div></article>
+</section>
+
+<section class="sec go" id="start">
+  <div><h2>What’s the job?</h2><p class="lead">A release, a tour, a launch or an idea that sounds impossible. Tell us and we’ll come back with how we’d pull it off.</p></div>
+  <form id="f" novalidate>
+    <fieldset aria-label="Who is it for?"><label><input type="radio" name="kind" value="Artist" checked><span>I’m an artist</span></label><label><input type="radio" name="kind" value="Brand"><span>I’m a brand</span></label><label><input type="radio" name="kind" value="Manager or label"><span>Manager or label</span></label></fieldset>
+    <label>Name<input name="name" autocomplete="name" required></label>
+    <label>Links<input name="links" placeholder="" autocomplete="url"></label>
+    <label>What’s coming up, and when?<textarea name="job" required></textarea></label>
+    <button class="btn" type="submit">Write the email</button>
+    <p class="fine" id="msg" role="status">This opens your email app with everything filled in. You press send.</p>
+  </form>
+</section>
+</main>
+
+<footer>
+  <p class="bill"><b>HEIST</b> <small>a company by</small><b>James Thomas</b> <small>and</small><b>Jesse Wellens</b> <small>creative direction</small><b>Jesse Wellens</b> <small>strategy and production</small><b>James Thomas</b> <small>produced with</small><b>THOMAS Productions</b></p>
+  <p class="fine">Artist photos from Wikimedia Commons, cropped and turned black and white, shared under the same licenses: Snoop Dogg by Diego Serrano (<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>), Eminem by Brendan_linden (<a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a>), Post Malone by Chrisallmeid (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>), Future, Tyga and Sheck Wes by Frank Schwichtenberg (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>), Chris Brown by B.a.B swag (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>), MGK by Erik Drost (<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>), Don Toliver by Premeditated (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>), John Summit by Wynneplaga (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>), Nora En Pure by Grbrowne (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>). Reel covers and set photo from @jessewelle.</p>
+  <p class="fine">© 2026 HEIST</p>
+</footer>
+<script>
+(function(){
+  var d=document,nav=d.getElementById('nav');
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(e){nav.classList.toggle('on',!e[0].isIntersecting)},{rootMargin:'-70px 0px 0px'}).observe(d.getElementById('top'));
+  }else nav.classList.add('on');
+  var f=d.getElementById('f'),m=d.getElementById('msg');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!f.elements.name.value.trim()||!f.elements.job.value.trim()){m.textContent='Add your name and what’s coming up, then press it again.';(f.elements.name.value.trim()?f.elements.job:f.elements.name).focus();return}
+    var b=['For: '+f.elements.kind.value,'Name: '+f.elements.name.value.trim()];
+    if(f.elements.links.value.trim())b.push('Links: '+f.elements.links.value.trim());
+    b.push('',f.elements.job.value.trim());
+    location.href='mailto:james@thomasproductionsco.com?subject='+encodeURIComponent('HEIST: '+f.elements.name.value.trim())+'&body='+encodeURIComponent(b.join('\n'));
+    m.textContent='Your email app should be open. Press send there and it reaches James.';
+  });
+})();
+</script>
+</body>
+</html>
